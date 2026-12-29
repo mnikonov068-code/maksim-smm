@@ -67,6 +67,24 @@
     });
   });
 
+  const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  const openTelegram = (url) => {
+    if (isMobile) {
+      window.location.href = url;
+      return;
+    }
+    window.open(url, "_blank", "noopener,noreferrer");
+  };
+
+  document.querySelectorAll('a[href^="https://t.me/"]').forEach((link) => {
+    link.addEventListener("click", (event) => {
+      if (!isMobile) return;
+      event.preventDefault();
+      openTelegram(link.href);
+    });
+  });
+
   if (!form) return;
 
   const status = form.querySelector(".form-status");
@@ -121,6 +139,6 @@
       status.textContent =
         "Откроется Telegram с готовым сообщением. На сервере сайта заявка не сохраняется — отправьте сообщение в чате.";
     }
-    window.open(url, "_blank", "noopener,noreferrer");
+    openTelegram(url);
   });
 })();

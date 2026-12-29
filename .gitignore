@@ -2,3 +2,17 @@
 Thumbs.db
 scripts/
 assets/fonts/google-fonts.css
+bot/.env
+bot/.venv/
+bot/data/
+bot/__pycache__/
+bot/*.log
+bot-cloud/.dev.vars
+bot-cloud/.env
+bot-cloud/node_modules/
+bot-vercel/.env
+bot-vercel/.vercel/
+bot-vercel/node_modules/
+bot-netlify/.env
+bot-netlify/.netlify/
+bot-netlify/node_modules/
