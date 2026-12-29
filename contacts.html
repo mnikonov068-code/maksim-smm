@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты | MAKSIM SMM для бизнеса</title>
+  <meta name="description" content="Связаться с Максимом: Telegram @maksim_content, ВКонтакте @maksim.content, Instagram maksim_smm_content. Форма заявки открывает готовое сообщение в Telegram.">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="MAKSIM — на главную">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">
+          <strong>MAKSIM</strong>
+          <small>SMM для бизнеса</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="about.html">Обо мне</a>
+        <a href="contacts.html" aria-current="page">Контакты</a>
+        <a class="btn btn-gold" href="https://t.me/maksim_content" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="eyebrow">Контакты</p>
+        <h1>Давайте обсудим ваш проект.</h1>
+        <p>Напишите в удобной социальной сети или заполните форму. После отправки откроется Telegram с уже собранным текстом заявки.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-cards">
+          <article class="contact-card reveal">
+            <p class="tag">Telegram</p>
+            <h3>@maksim_content</h3>
+            <p>Основной канал для заявок и обсуждения проекта.</p>
+            <a class="btn btn-gold btn-full" href="https://t.me/maksim_content" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+          </article>
+          <article class="contact-card reveal">
+            <p class="tag">ВКонтакте</p>
+            <h3>@maksim.content</h3>
+            <p>Можно написать сообщение во ВКонтакте, если так удобнее.</p>
+            <a class="btn btn-ghost btn-full" href="https://vk.com/maksim.content" target="_blank" rel="noopener noreferrer">Открыть ВКонтакте</a>
+          </article>
+          <article class="contact-card reveal">
+            <p class="tag">Instagram</p>
+            <h3>maksim_smm_content</h3>
+            <p>Профиль в Instagram для знакомства с подачей и визуалом.</p>
+            <a class="btn btn-ghost btn-full" href="https://www.instagram.com/maksim_smm_content/" target="_blank" rel="noopener noreferrer">Открыть Instagram</a>
+          </article>
+        </div>
+
+        <form class="form reveal" id="lead-form" novalidate>
+          <div>
+            <p class="eyebrow">Заявка</p>
+            <h2>Расскажите о задаче</h2>
+            <p class="muted" style="margin-top: 10px;">Форма не сохраняет данные на сервере. После проверки полей откроется Telegram с предварительно заполненным сообщением.</p>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <span class="field-error" data-error-for="name"></span>
+            </div>
+            <div class="field">
+              <label for="business">Название бизнеса</label>
+              <input id="business" name="business" type="text" required>
+              <span class="field-error" data-error-for="business"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="niche">Направление бизнеса</label>
+              <input id="niche" name="niche" type="text" placeholder="Например, кофейня или студия" required>
+              <span class="field-error" data-error-for="niche"></span>
+            </div>
+            <div class="field">
+              <label for="service">Какая услуга интересует</label>
+              <select id="service" name="service" required>
+                <option value="">Выберите услугу</option>
+                <option value="Контент-пакет на 14 дней">Контент-пакет на 14 дней</option>
+                <option value="Упаковка социальных сетей">Упаковка социальных сетей</option>
+                <option value="Ведение социальных сетей">Ведение социальных сетей</option>
+                <option value="Пока не определился">Пока не определился</option>
+              </select>
+              <span class="field-error" data-error-for="service"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contact">Контакт для связи</label>
+            <input id="contact" name="contact" type="text" placeholder="Telegram, телефон или email" required>
+            <span class="field-error" data-error-for="contact"></span>
+          </div>
+
+          <div class="field">
+            <label for="task">Краткое описание задачи</label>
+            <textarea id="task" name="task" required></textarea>
+            <span class="field-error" data-error-for="task"></span>
+          </div>
+
+          <button class="btn btn-gold btn-full" type="submit">Отправить заявку</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>MAKSIM</h3>
+        <p>SMM для бизнеса. Контент, оформление и ведение социальных сетей.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Разделы</h3>
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги и цены</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="about.html">Обо мне</a>
+      </div>
+      <div class="footer-links">
+        <h3>Связь</h3>
+        <a href="https://t.me/maksim_content" target="_blank" rel="noopener noreferrer">Telegram @maksim_content</a>
+        <a href="https://vk.com/maksim.content" target="_blank" rel="noopener noreferrer">ВКонтакте @maksim.content</a>
+        <a href="https://www.instagram.com/maksim_smm_content/" target="_blank" rel="noopener noreferrer">Instagram maksim_smm_content</a>
+      </div>
+    </div>
+    <div class="container copyright">© <span data-year></span> MAKSIM. Заявки с формы передаются через Telegram, без серверного хранения.</div>
+  </footer>
+
+  <a class="telegram-float" href="https://t.me/maksim_content" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.5 3.8 11.2c-1.2.5-1.2 1.1-.2 1.4l4.5 1.4 1.7 5.3c.2.7.1.9.8.9.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.6.2 1.8-.9l3.3-15.4c.3-1.3-.5-1.9-1.6-1.3Z"/></svg>
+    <span>Telegram</span>
+  </a>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var service = params.get("service");
+      var select = document.getElementById("service");
+      if (!select || !service) return;
+      var map = {
+        content: "Контент-пакет на 14 дней",
+        packaging: "Упаковка социальных сетей",
+        management: "Ведение социальных сетей"
+      };
+      if (map[service]) select.value = map[service];
+    })();
+  </script>
+</body>
+</html>
